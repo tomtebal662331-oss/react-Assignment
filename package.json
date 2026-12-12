@@ -7,11 +7,12 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node --experimental-strip-types --test src/utils/formatTime.test.mjs"
+    "test": "node --experimental-strip-types --test src/utils/formatTime.test.mjs src/services/githubService.test.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "axios": "^1.7.9"
   },
   "devDependencies": {
     "@types/react": "^19.1.8",
